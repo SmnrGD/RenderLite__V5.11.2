@@ -488,6 +488,13 @@ static void applyTitleBar() {
     // Make Windows redraw the title bar right away
     SetWindowPos(target, nullptr, 0, 0, 0, 0,
                  SWP_NOMOVE | SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE | SWP_FRAMECHANGED);
+    RedrawWindow(target, nullptr, nullptr, RDW_INVALIDATE | RDW_FRAME | RDW_UPDATENOW);
+
+    // Switching the window between its inactive and active look makes the
+    // new color show without having to switch to another window
+    bool isActive = (GetForegroundWindow() == target);
+    SendMessageW(target, WM_NCACTIVATE, isActive ? FALSE : TRUE, 0);
+    SendMessageW(target, WM_NCACTIVATE, isActive ? TRUE : FALSE, 0);
 
     s_titleHwnd = target;
     s_titleApplied = s_titleMode;
