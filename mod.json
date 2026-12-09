@@ -5,7 +5,7 @@
   },
   "id": "kayttaja.renderlite",
   "name": "RenderLite",
-  "version": "v1.6.1",
+  "version": "v1.6.2",
   "developer": "SmnrGD",
   "description": "Windows performance toolkit for Geometry Dash, with process and thread controls and automatic settings restore.",
   "repository": "https://github.com/SmnrGD/RenderLite__V5.11.2",
@@ -131,17 +131,6 @@
       "description": "Turns off Windows notification pop-ups while the game is running and restores them when it closes. Windows itself does not let mods switch its Focus assist on, so this only hides the pop-ups.",
       "type": "bool",
       "default": false
-    },
-    "game-mode": {
-      "name": "Windows Game Mode",
-      "description": "Enables or disables Windows Game Mode's automatic Game Bar settings. The previous registry values are restored when the game closes. Results vary by system.",
-      "type": "string",
-      "default": "No change",
-      "one-of": [
-        "No change",
-        "Enabled",
-        "Disabled"
-      ]
     },
     "title-bar": {
       "name": "Dark window title bar",
