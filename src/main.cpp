@@ -800,7 +800,6 @@ static void restorePreviousSettings() {
     applyTimer("Windows default");
     applyPowerPlan("No change");
     applyFocusMode(false);
-    applyGameMode("No change");
     applyGameDvr(false);
     applyFullscreenOptimization("Windows default");
 
